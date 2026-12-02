@@ -1,25 +1,16 @@
 {
   "files": {
-    "main.js": "/static/js/main.f93e775a.chunk.js",
-    "main.js.map": "/static/js/main.f93e775a.chunk.js.map",
-    "runtime-main.js": "/static/js/runtime-main.c1b78c5f.js",
-    "runtime-main.js.map": "/static/js/runtime-main.c1b78c5f.js.map",
-    "static/css/2.17e5ed98.chunk.css": "/static/css/2.17e5ed98.chunk.css",
-    "static/js/2.cb8b4373.chunk.js": "/static/js/2.cb8b4373.chunk.js",
-    "static/js/2.cb8b4373.chunk.js.map": "/static/js/2.cb8b4373.chunk.js.map",
-    "index.html": "/index.html",
-    "precache-manifest.17c6b71ac3237455b8d1267e56768875.js": "/precache-manifest.17c6b71ac3237455b8d1267e56768875.js",
-    "service-worker.js": "/service-worker.js",
-    "static/css/2.17e5ed98.chunk.css.map": "/static/css/2.17e5ed98.chunk.css.map",
-    "static/js/2.cb8b4373.chunk.js.LICENSE": "/static/js/2.cb8b4373.chunk.js.LICENSE",
-    "static/media/slider2X_750px.png": "/static/media/slider2X_750px.a83f83f8.png",
-    "static/media/tenby-five.otf": "/static/media/tenby-five.3264c871.otf",
-    "static/media/worker.png": "/static/media/worker.e5a1c095.png"
+    "main.css": "/website/static/css/main.ecee8e9a.css",
+    "main.js": "/website/static/js/main.b2feb306.js",
+    "static/media/slider2X_750px.png": "/website/static/media/slider2X_750px.e1e5bae30dc9e9a0ef69.png",
+    "static/media/worker.png": "/website/static/media/worker.16e0db74e1264aeef117.png",
+    "static/media/tenby-five.otf": "/website/static/media/tenby-five.80eaa68d9c86152b4655.otf",
+    "index.html": "/website/index.html",
+    "main.ecee8e9a.css.map": "/website/static/css/main.ecee8e9a.css.map",
+    "main.b2feb306.js.map": "/website/static/js/main.b2feb306.js.map"
   },
   "entrypoints": [
-    "static/js/runtime-main.c1b78c5f.js",
-    "static/css/2.17e5ed98.chunk.css",
-    "static/js/2.cb8b4373.chunk.js",
-    "static/js/main.f93e775a.chunk.js"
+    "static/css/main.ecee8e9a.css",
+    "static/js/main.b2feb306.js"
   ]
 }
